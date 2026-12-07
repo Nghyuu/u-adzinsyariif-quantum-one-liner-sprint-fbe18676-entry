@@ -1,17 +1,9 @@
-# Quantum One-Liner Sprint — Entry 1
+# The Cat Files a Complaint
+
+> Until you open the box, I am both asleep on your laptop and knocking your coffee off the desk — and both are your problem.
+
+A quantum one-liner from Schrödinger's cat, who insists that while the box stays shut, every version of it is the human's problem.
 
 [![badge](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Nghyuu/u-adzinsyariif-quantum-one-liner-sprint-fbe18676-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Nghyuu/u-adzinsyariif-quantum-one-liner-sprint-fbe18676-entry/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-
-A program (`main.ts`) that writes exactly one funny line to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` for the Quantum One-Liner Sprint on
-[make.fun](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676).
-
-The line, spoken by a quantum computer:
-
-> I can try every restaurant in the city at once, and I still can't decide what I want for lunch.
-
-The joke: a machine that explores every possibility in superposition at once
-still can't make the most ordinary decision of all — what to have for lunch.
-All that parallel power, zero decisiveness.
